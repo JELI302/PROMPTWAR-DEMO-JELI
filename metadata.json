@@ -1,0 +1,6 @@
+{
+  "name": "AI Text Rewriter",
+  "description": "A minimal, responsive web app that rewrites text into clear, simple English using the Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
